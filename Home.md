@@ -72,5 +72,5 @@ _./b2 install_
 (1) wget https://github.com/BVLC/caffe/archive/master.zip  
 (2) unzip master.zip  
 (3) cd caffe-master  
-(4) build 전, Makefile.config에서 set BLAS := open로 수정 (원본은 atlas임)
-_그 밖에 필요한 경우, Makefile.config의 항목 수정_
+(4) build 전, Makefile.config에서 set BLAS := open로 수정 (원본은 atlas임)  
+_그 밖에 필요한 경우, Makefile.config의 항목 수정 (예를 들어, cuDNN 관련 설정 등. 상세 내용은 위의 링크 참조)_
