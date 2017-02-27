@@ -17,6 +17,8 @@ The BLAS (Basic Linear Algebra Subprograms) are routines that provide standard b
 (3) cd xianyi-OpenBLAS-bcfc298   
 (4) make  
 
+* ATLAS 다운로드 (wget https://sourceforge.net/projects/math-atlas/files/Stable/3.10.3/atlas3.10.3.tar.bz2)
+
 **3. Boost**  
 Boost provides free peer-reviewed portable C++ source libraries.  
 * Boost 설치  
@@ -66,5 +68,9 @@ _./b2 install_
 
 # (4) Caffe Compilation ( http://caffe.berkeleyvision.org/installation.html#compilation )  
 **1. Installation**  
-* wget https://github.com/BVLC/caffe/archive/master.zip  
-* unzip master.zip
+* Compilation with Make 
+(1) wget https://github.com/BVLC/caffe/archive/master.zip  
+(2) unzip master.zip  
+(3) cd caffe-master  
+(4) build 전, Makefile.config에서 set BLAS := open로 수정 (원본은 atlas임)
+_그 밖에 필요한 경우, Makefile.config의 항목 수정_
