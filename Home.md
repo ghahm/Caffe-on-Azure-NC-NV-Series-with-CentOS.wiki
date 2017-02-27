@@ -28,7 +28,9 @@ _./b2 install_
 
 ## (2.2) Optional dependencies:
 **1. OpenCV >= 2.4 including 3.0**  
+
 **2. IO libraries: lmdb, leveldb (note: leveldb requires snappy)**  
+
 **3. cuDNN for GPU acceleration (v5)**  
 * **cuDNN Caffe**: for fastest operation Caffe is accelerated by drop-in integration of NVIDIA cuDNN. To speed up your Caffe models, install cuDNN then uncomment the USE_CUDNN := 1 flag in Makefile.config when installing Caffe. Acceleration is automatic. The current version is cuDNN v5; older versions are supported in older Caffe.
 
@@ -46,15 +48,15 @@ _./b2 install_
 (4) ./configure  
 (5) sudo make install  
 
+* gflags를 설치할 디텍토리에서  
+(1) wget https://github.com/schuhschuh/gflags/archive/master.zip  
+(2) unzip master.zip  
+(3) cd gflags-master  
+(4) mkdir build && cd build  
+(5) export CXXFLAGS="-fPIC" && cmake .. && make VERBOSE=1  
+(6) sudo make install  
 
-				□ gflags를 설치할 디텍토리에서
-					® wget https://github.com/schuhschuh/gflags/archive/master.zip
-					® unzip master.zip
-					® cd gflags-master
-					® mkdir build && cd build
-					® export CXXFLAGS="-fPIC" && cmake .. && make VERBOSE=1
-					® sudo make install
-				□ lmdb를 설치할 디텍토리에서
-					® git clone https://github.com/LMDB/lmdb
-					® cd lmdb/libraries/liblmdb
-make && make install
+* lmdb를 설치할 디텍토리에서  
+(1) git clone https://github.com/LMDB/lmdb  
+(2) cd lmdb/libraries/liblmdb  
+(3) make && make install
