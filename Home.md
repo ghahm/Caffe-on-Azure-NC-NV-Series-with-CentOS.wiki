@@ -60,3 +60,8 @@ _./b2 install_
 (1) git clone https://github.com/LMDB/lmdb  
 (2) cd lmdb/libraries/liblmdb  
 (3) make && make install
+
+# (4) Caffe Compilation ( http://caffe.berkeleyvision.org/installation.html#compilation )  
+**1. Installation**  
+* wget https://github.com/BVLC/caffe/archive/master.zip  
+* unzip master.zip
