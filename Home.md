@@ -36,4 +36,25 @@ _./b2 install_
 **1. General dependencies**  
 * sudo su  
 * yum-config-manager --enable epel (Repository 업데이트)  
-* sudo yum install protobuf-devel leveldb-devel snappy-devel opencv-devel boost-devel hdf5-devel
+* sudo yum install protobuf-devel leveldb-devel snappy-devel opencv-devel boost-devel hdf5-devel  
+
+**2. Remaining dependencies, if not found**  
+* glog를 설치할 디텍토리에서  
+(1) wget https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/google-glog/glog-0.3.3.tar.gz  
+(2) tar zxvf glog-0.3.3.tar.gz  
+(3) cd glog-0.3.3  
+(4) ./configure  
+(5) sudo make install  
+
+
+				□ gflags를 설치할 디텍토리에서
+					® wget https://github.com/schuhschuh/gflags/archive/master.zip
+					® unzip master.zip
+					® cd gflags-master
+					® mkdir build && cd build
+					® export CXXFLAGS="-fPIC" && cmake .. && make VERBOSE=1
+					® sudo make install
+				□ lmdb를 설치할 디텍토리에서
+					® git clone https://github.com/LMDB/lmdb
+					® cd lmdb/libraries/liblmdb
+make && make install
