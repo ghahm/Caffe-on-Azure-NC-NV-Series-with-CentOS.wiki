@@ -36,4 +36,4 @@ _./b2 install_
 **1. General dependencies**  
 * sudo su  
 * yum-config-manager --enable epel (Repository 업데이트)  
-** sudo yum install protobuf-devel leveldb-devel snappy-devel opencv-devel boost-devel hdf5-devel
+* sudo yum install protobuf-devel leveldb-devel snappy-devel opencv-devel boost-devel hdf5-devel
