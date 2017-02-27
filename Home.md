@@ -17,7 +17,7 @@ The BLAS (Basic Linear Algebra Subprograms) are routines that provide standard b
 (3) cd xianyi-OpenBLAS-bcfc298   
 (4) make  
 
-**3. Boost  
+**3. Boost**  
 Boost provides free peer-reviewed portable C++ source libraries.  
 * Boost 설치  
 (1) wget https://sourceforge.net/projects/boost/files/boost/1.63.0/boost_1_63_0.zip  
@@ -27,9 +27,9 @@ _./bootstrap.sh --prefix=path/to/installation/prefix_
 _./b2 install_
 
 ## (2.2) Optional dependencies:
-**1. OpenCV >= 2.4 including 3.0  
-**2. IO libraries: lmdb, leveldb (note: leveldb requires snappy)  
-**3. cuDNN for GPU acceleration (v5)
+**1. OpenCV >= 2.4 including 3.0**  
+**2. IO libraries: lmdb, leveldb (note: leveldb requires snappy)**  
+**3. cuDNN for GPU acceleration (v5)** 
 
 # (3) 관련 라이브러리 설치  
 **1. CUDA (Compute Unified Device Architecture)**  
