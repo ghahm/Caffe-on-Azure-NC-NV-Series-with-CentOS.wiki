@@ -68,7 +68,7 @@ _./b2 install_
 
 # (4) Caffe Compilation ( http://caffe.berkeleyvision.org/installation.html#compilation )  
 **1. Installation**  
-* Compilation with Make 
+* Compilation with Make  
 (1) wget https://github.com/BVLC/caffe/archive/master.zip  
 (2) unzip master.zip  
 (3) cd caffe-master  
