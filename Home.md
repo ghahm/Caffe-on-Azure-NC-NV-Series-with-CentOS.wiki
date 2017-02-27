@@ -29,7 +29,8 @@ _./b2 install_
 ## (2.2) Optional dependencies:
 **1. OpenCV >= 2.4 including 3.0**  
 **2. IO libraries: lmdb, leveldb (note: leveldb requires snappy)**  
-**3. cuDNN for GPU acceleration (v5)** 
+**3. cuDNN for GPU acceleration (v5)**  
+* **cuDNN Caffe**: for fastest operation Caffe is accelerated by drop-in integration of NVIDIA cuDNN. To speed up your Caffe models, install cuDNN then uncomment the USE_CUDNN := 1 flag in Makefile.config when installing Caffe. Acceleration is automatic. The current version is cuDNN v5; older versions are supported in older Caffe.
 
 # (3) 관련 라이브러리 설치  
 **1. CUDA (Compute Unified Device Architecture)**  
