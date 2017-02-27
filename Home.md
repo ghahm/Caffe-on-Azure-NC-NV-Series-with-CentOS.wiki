@@ -8,4 +8,20 @@
 CUDA ("Compute Unified Device Architecture", 쿠다)는 그래픽 처리 장치(GPU)에서 수행하는 (병렬 처리) 알고리즘을 C 프로그래밍 언어를 비롯한 산업 표준 언어를 사용하여 작성할 수 있도록 하는 GPGPU 기술  
 * Installation : https://github.com/ghahm/Tensorflow-on-Azure-NC-NV-Series-with-CentOS/wiki 의 (3.2) 참조
 
-**2. sudo yum install cmake**
+**2. BLAS ( several implementations of this library : ATLAS / Intel MKL / OpenBLAS 중 선택)**  
+The BLAS (Basic Linear Algebra Subprograms) are routines that provide standard building blocks for performing basic vector and matrix operations.
+* OpenBLAS 설치  
+(1) wget https://github.com/xianyi/OpenBLAS/zipball/master/openblas.zip  
+(2) unzip openblas.zip  
+(3) cd xianyi-OpenBLAS-bcfc298   
+(4) make  
+
+**3. Boost  
+Boost provides free peer-reviewed portable C++ source libraries.  
+* Boost 설치  
+(1) wget https://sourceforge.net/projects/boost/files/boost/1.63.0/boost_1_63_0.zip  
+(2) unzip boost_1_63_0.zip  
+(3) Boost를 home 디렉토리에서   
+_./bootstrap.sh --prefix=path/to/installation/prefix_  
+_./b2 install_
+
