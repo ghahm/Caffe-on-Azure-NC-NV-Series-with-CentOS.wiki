@@ -64,9 +64,9 @@ _./b2 install_
 * lmdb를 설치할 디텍토리에서  
 (1) git clone https://github.com/LMDB/lmdb  
 (2) cd lmdb/libraries/liblmdb  
-(3) sudo su
-(4) make && make install
-(5) exit
+(3) sudo su  
+(4) make && make install  
+(5) exit  
 
 # (4) Caffe Compilation ( http://caffe.berkeleyvision.org/installation.html#compilation )  
 **1. Installation**  
