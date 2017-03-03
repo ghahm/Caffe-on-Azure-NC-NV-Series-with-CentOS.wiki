@@ -16,6 +16,8 @@ The BLAS (Basic Linear Algebra Subprograms) are routines that provide standard b
 (2) unzip openblas.zip  
 (3) cd xianyi-OpenBLAS-bcfc298   
 (4) sudo make all install  
+(5) cd /opt/OpenBLAS/include (make install 실행 시, 별도로 디렉토리를 지정하지 않으면 /opt/OpenBLAS 디렉토리에 설치)  
+(6) sudo cp include/*.h /usr/include  
 
 * ATLAS 다운로드 (wget https://sourceforge.net/projects/math-atlas/files/Stable/3.10.3/atlas3.10.3.tar.bz2)
 
